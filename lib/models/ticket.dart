@@ -7,9 +7,12 @@ class Ticket {
   final int boletosTerceraEdad;
   final String dia;
 
+  final List<String> asientos;
+
   final double subtotalGeneral;
   final double subtotalEstudiante;
   final double subtotalTerceraEdad;
+
   final double descuentoMiercoles;
   final double descuentoTotal;
   final double cargoServicio;
@@ -21,6 +24,7 @@ class Ticket {
     required this.boletosEstudiante,
     required this.boletosTerceraEdad,
     required this.dia,
+    required this.asientos,
     required this.subtotalGeneral,
     required this.subtotalEstudiante,
     required this.subtotalTerceraEdad,
